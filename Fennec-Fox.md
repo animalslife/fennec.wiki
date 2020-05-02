@@ -31,4 +31,6 @@ Fennecs are highly social animals that reside in close family groups usually com
 Social rank among fennecs is communicated mainly through play and visual and tactile communication. Fennec foxes of all ages also make frequent and varied vocalizations such as chatters, whimpers, wails, growls, and shrieks.
 
 ## What do Fennec Foxes Eat
-Living in deserts, it can be hard to find food. [fennec foxex](https://animalsarea.com/desert-fox/) are omnivores. They prefer any type of desert fruits, leaves, and grasses they can find. On cool nights they also can be found hunting for insects, small rodents, and reptiles. the fennec fox uses its ultra-sensitive hearing to hunt their prey. [the fennec fox](https://animalsarea.com/desert-fox/) can get all its water from the things they consume. Their kidneys are designed to keep water loss to a minimum being that they live in a desert environment
+Living in deserts, it can be hard to find food. [fennec foxex](https://animalsarea.com/desert-fox/) are omnivores. They prefer any type of desert fruits, leaves, and grasses they can find. On cool nights they also can be found hunting for insects, small rodents, and reptiles. the fennec fox uses its ultra-sensitive hearing to hunt their prey. [the fennec fox](https://animalsarea.com/desert-fox/) can get all its water from the things they consume. Their kidneys are designed to keep water loss to a minimum being that they live in a desert environment.
+
+source :+1: [fennec foxex](https://animalsarea.com/desert-fox/)
